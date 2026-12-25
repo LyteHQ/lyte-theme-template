@@ -1,0 +1,67 @@
+{
+  "schema": 2,
+  "styles": [
+    { "window": "all", "file": "styles/all.css" },
+    { "window": "desktop", "file": "styles/desktop.css" },
+    { "window": "main", "file": "styles/main.css" },
+    { "window": "settings", "file": "styles/settings.css" },
+    { "window": "friends", "file": "styles/friends.css" },
+    { "window": "overlay", "file": "styles/overlay.css" },
+    { "window": "menus", "file": "styles/menus.css" },
+    { "window": "notifications", "file": "styles/notifications.css" },
+    { "window": "dialogs", "file": "styles/dialogs.css" },
+    { "window": "login", "file": "styles/login.css" },
+    { "window": "offers", "file": "styles/offers.css" },
+    { "window": "bigpicture", "file": "styles/bigpicture.css" },
+    { "window": "store", "file": "styles/store.css" },
+    { "window": "community", "file": "styles/community.css" },
+    { "window": "web", "file": "styles/web.css" }
+  ],
+  "options": [
+    {
+      "id": "accent",
+      "type": "color",
+      "label": "Accent color",
+      "description": "Primary highlight color used across buttons and focus rings.",
+      "group": "Colors",
+      "default": "#c8f542"
+    },
+    {
+      "id": "corner-radius",
+      "type": "slider",
+      "label": "Corner radius",
+      "description": "Rounding applied to cards and menus.",
+      "group": "Layout",
+      "min": 0,
+      "max": 16,
+      "step": 1,
+      "unit": "px",
+      "default": 6
+    },
+    {
+      "id": "compact-layout",
+      "type": "toggle",
+      "label": "Compact spacing",
+      "description": "Tighten padding in desktop windows.",
+      "group": "Layout",
+      "default": false,
+      "file": "styles/compact.css"
+    },
+    {
+      "id": "surface-style",
+      "type": "select",
+      "label": "Surface style",
+      "description": "Choose between flat or softly elevated surfaces.",
+      "group": "Appearance",
+      "default": "flat",
+      "choices": [
+        { "value": "flat", "label": "Flat" },
+        { "value": "elevated", "label": "Elevated", "file": "styles/elevated.css" }
+      ]
+    }
+  ],
+  "startup": {
+    "background": "assets/startup-bg.jpg",
+    "spinner": "assets/startup-spinner.png"
+  }
+}

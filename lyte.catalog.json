@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "type": "theme",
+  "name": "My LYTE Theme",
+  "description": "Starter template with all 15 Steam window targets, user options, and native startup box images.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "preview": "assets/preview.png",
+  "tags": ["dark", "template"]
+}

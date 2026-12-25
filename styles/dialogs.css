@@ -1,0 +1,1 @@
+body.ModalDialogBody { background-color: var(--template-surface); padding: var(--template-gap, 10px); box-shadow: var(--template-shadow, none); }
